@@ -27,6 +27,7 @@ CovidActNow, response simulator [link](https://covidactnow.org/covid-response-si
   * For young people (by elementary, middle, and high school)
     * Guess: (50-90%)
 * Testing false positive and false negative
+  * Harvard [link](https://www.health.harvard.edu/blog/which-test-is-best-for-covid-19-2020081020734)
   * Guess: false negatives = 30%. This is based on testing-as-performed. Most tests have false negatives that are very low (under 5%), but errors in lab procedures or handling can introduce more false negatives.
 
 
