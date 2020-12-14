@@ -1,10 +1,10 @@
 # Welcome to the covid-estimators wiki!
 
 ## Estimators
-Jimenez, infectivity tool [link](https://tinyurl.com/covid-estimator)
-MIT, crowd size limit tool [link](https://indoor-covid-safety.herokuapp.com/)
-GA-tech, community prevalence [link](https://covid19risk.biosci.gatech.edu/)
-CovidActNow, response simulator [link](https://covidactnow.org/covid-response-simulator-redirect)
+* Jimenez CU-Boulder, infectivity tool [link](https://tinyurl.com/covid-estimator)
+* MIT by KBB, crowd size limit tool [link](https://indoor-covid-safety.herokuapp.com/)
+* GA-Tech, community prevalence [link](https://covid19risk.biosci.gatech.edu/)
+* CovidActNow, response simulator [link](https://covidactnow.org/covid-response-simulator-redirect)
 
 ## Key parameters
 * Quanta emissions rates (breathing, talking, sneezing, singing, etc)
