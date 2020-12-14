@@ -8,7 +8,8 @@
 
 ## Key parameters
 * Quanta emissions rates (breathing, talking, sneezing, singing, etc)
-* Relative importance of droplets vs aerosols [placeholder link](https://tinyurl.com/aerosolVSdroplets)
+* Relative importance of droplets vs aerosols 
+  * [Intuitive introduction link](https://tinyurl.com/aerosolVSdroplets) or details [[Particle size of droplets aerosols]]
   * Need to understand the distribution of particle size. One might assume virus is uniformly distributed by volume (initial hypothesis). Then, one would want to get a function of the time droplets stay in the air as a function of particle size. 
 * What masks are used? (distribution)
   * Guess: about 25% are using weak masks as effective as bandanas. About 70% are using 3-layer masks or equivalent. About 10% are using superior masks.
