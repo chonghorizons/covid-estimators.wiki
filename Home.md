@@ -30,11 +30,11 @@
   * [[Secondary Attack Rates at School]] for details
   * [Italy data](https://www.medrxiv.org/content/10.1101/2020.11.17.20229583v1.full.pdf)  (Oct 2020) suggests a secondary attack rate of 3%. Total index cases was about 0.1% (43 out of 31,000)
   * Higher (6.64%) for high school. Lower for primary school (0.44%)
-
 * Asymptomatic proportion
   * For adults (50%?)
   * For young people (by elementary, middle, and high school)
     * Guess: (50-90%)
+    * Details: [[Asymptomatic Percentage in Young People]]
 * Testing false positive and false negative
   * Harvard [link](https://www.health.harvard.edu/blog/which-test-is-best-for-covid-19-2020081020734)
   * Guess: false negatives = 30%. This is based on testing-as-performed. Most tests have false negatives that are very low (under 5%), but errors in lab procedures or handling can introduce more false negatives.
