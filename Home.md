@@ -15,7 +15,10 @@
   * Need to understand the distribution of particle size. One might assume virus is uniformly distributed by volume (initial hypothesis). Then, one would want to get a function of the time droplets stay in the air as a function of particle size. 
 * What masks are used? (distribution)
   * Guess: about 25% are using weak masks as effective as bandanas. About 70% are using 3-layer masks or equivalent. About 10% are using superior masks.
+  * Data to use: SOURCE CONTROL effectiveness of about 60%. INHALATION FILTRATION of about 50%
 * What proportion of masks are worn incorrectly and how does that affect protection level?
+  * Parameterization used in Jiminez: 30% effectiveness for SOURCE CONTROL and 25% effectiveness for INHALATION.
+    * These will vary a lot by geography and community. It's also an easy parameter to adjust based on local information. (E.g., go to Walmart and School and look at what how well masks are worn.
   * About 50% of masks are worn poorly or very poorly. The proportion of poorly worn masks is higher for weaker masks. (A person wearing a bandana is more likely not to put in effort to wear protection right. A person wearing a superior mask is more likely to wear it right).
   * Overall, a reasonable guess is that overall mask effectiveness is only about 25-50% of what it would be if worn perfectly.
 * Quanta / viral concentrations as a function of disease severity/ asymptomaticity/load severity?
