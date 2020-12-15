@@ -1,6 +1,8 @@
 ## Working Hypothesis
 The Ascertainment Bias should be set to 3.0.
 
+related: [[Ascertainment Bias in Schools]]
+
 ## Details
 Ascertainment bias refers to the under-detection of positive cases. Not everyone gets tested who gets sick.
 
