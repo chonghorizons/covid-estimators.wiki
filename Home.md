@@ -27,9 +27,10 @@
 * [[Secondary Attack Rates at home]]
   * 20-90%. With a midpoint of 50%.
 * Infectivity of young people(by elementary, middle, and high school)
-  * Based on lower inhalation rates, young people may be about 1/4 of the risk of getting infected.
-  * Based on lower disease severity, young people might also be about 1/4 the amount of infective virus shed.(quanta)
-  * This 1/16th (-94% reduction) in infectivity is good. However, it may still be a pathway for "hidden" community transmission
+  * [[Secondary Attack Rates at School]] for details
+  * [Italy data](https://www.medrxiv.org/content/10.1101/2020.11.17.20229583v1.full.pdf)  (Oct 2020) suggests a secondary attack rate of 3%. Total index cases was about 0.1% (43 out of 31,000)
+  * Higher (6.64%) for high school. Lower for primary school (0.44%)
+
 * Asymptomatic proportion
   * For adults (50%?)
   * For young people (by elementary, middle, and high school)
