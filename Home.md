@@ -8,6 +8,8 @@
 
 ## Key parameters
 * Quanta emissions rates (breathing, talking, sneezing, singing, etc)
+* Ascertainment Bias
+  * recommend using 3.0. See [[Ascertainment Bias]]
 * Relative importance of droplets vs aerosols 
   * [Intuitive introduction link](https://tinyurl.com/aerosolVSdroplets) or details [[Particle size of droplets aerosols]]
   * Need to understand the distribution of particle size. One might assume virus is uniformly distributed by volume (initial hypothesis). Then, one would want to get a function of the time droplets stay in the air as a function of particle size. 
