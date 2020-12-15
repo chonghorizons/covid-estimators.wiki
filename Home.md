@@ -24,7 +24,7 @@
 * Quanta / viral concentrations as a function of disease severity/ asymptomaticity/load severity?
   * It may be that some people are less infective. If one is exposed to a low dose (or one's innate immune system combats the virus aggressively), viral replication and spread will be limited. Anti 
   * We already know that infectivity peaks in the early stages of the disease, maybe in the first 5 days. Symptoms tend to appear after 2 days. So day 1 and 2 are always without symptoms. Day 3, 4, 5 are without symptoms half the time. On day 6 and after, the infectivity goes down.
-* [[Secondary Attack Rates at home]]
+* [[Secondary Attack Rates at Home]]
   * 20-90%. With a midpoint of 50%.
 * Infectivity of young people(by elementary, middle, and high school)
   * [[Secondary Attack Rates at School]] for details
