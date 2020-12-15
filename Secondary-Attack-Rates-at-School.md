@@ -3,7 +3,7 @@
 
 
 ## Details
-### Italy study measured secondary attack rates.
+### [Italy study](https://www.medrxiv.org/content/10.1101/2020.11.17.20229583v1.full.pdf ) measured secondary attack rates.
 * Data seems well measured.
 * They wore masks and used protective protocols.
   * `During the study period, schools adopted the following social distancing measures: mandatory
@@ -19,6 +19,8 @@ mandatory (12)`
 * This might touch on the important school reopening parameter: [[Asymptomatic percentage in young people]]
   * I contacted the author on Dec 14.
 
+### India study
+* This is early data, mostly of household transmission. See [[Secondary Attack Rates at Home]]
 
 ### Speculation based on inhalation rates
 * Based on lower inhalation rates, young people may be about 1/4 of the risk of getting infected.
