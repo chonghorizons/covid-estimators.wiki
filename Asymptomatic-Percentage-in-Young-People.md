@@ -7,8 +7,8 @@
     * 12 index cases, 38 secondary cases
     * 1200 contacts traced. 1198 tested. --> very little test-refusal bias.
     * About 50% symptomatic rate among the secondary infections.
-  * [https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2020.25.49.2001911] 
-  * [https://www.eurosurveillance.org/content/table/10.2807/1560-7917.ES.2020.25.49.2001911.t3?fmt=ahah&fullscreen=true] is the key table
+  * [[https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2020.25.49.2001911]]
+  * [[https://www.eurosurveillance.org/content/table/10.2807/1560-7917.ES.2020.25.49.2001911.t3?fmt=ahah&fullscreen=true]] is the key table
 
 ## Conjectures / Old
 Infectivity may be greatest for 0-2 days after symptom onset and 0-2 days before symptoms. This means "presymptomatic" may be a large proportion of infectivity.
