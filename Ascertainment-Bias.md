@@ -1,5 +1,5 @@
 ## Working Hypothesis
-The Ascertainment Bias should be set to 3.0.
+recommend: The Ascertainment Bias should be set to 3.0.
 
 related: [[Ascertainment Bias in Schools]]
 
