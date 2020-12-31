@@ -3,7 +3,7 @@
 
 
 ## Details
-### [Italy study](https://www.medrxiv.org/content/10.1101/2020.11.17.20229583v1.full.pdf ) measured secondary attack rates.
+### [Italy study](https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2020.25.49.2001911 ) measured secondary attack rates.
 * Data seems well measured.
 * They wore masks and used protective protocols.
   * `During the study period, schools adopted the following social distancing measures: mandatory
