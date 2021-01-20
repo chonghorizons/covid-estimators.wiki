@@ -21,7 +21,7 @@
     * These will vary a lot by geography and community. It's also an easy parameter to adjust based on local information. (E.g., go to Walmart and School and look at what how well masks are worn.
   * About 50% of masks are worn poorly or very poorly. The proportion of poorly worn masks is higher for weaker masks. (A person wearing a bandana is more likely not to put in effort to wear protection right. A person wearing a superior mask is more likely to wear it right).
   * Overall, a reasonable guess is that overall mask effectiveness is only about 25-50% of what it would be if worn perfectly.
-* Quanta / viral concentrations as a function of disease severity/ asymptomaticity/load severity?
+* [[Quanta / viral concentrations]] as a function of disease severity/ asymptomaticity/load severity?
   * Quanta emissions is about 2 quanta/h for breathing, 25 quanta/hr for speaking, and up to 900 quanta/h for choir singing.
   * It may be that some people are less infective. If one is exposed to a low dose (or one's innate immune system combats the virus aggressively), viral replication and spread will be limited.
   * We already know that infectivity peaks in the early stages of the disease, maybe in the first 5 days. Symptoms tend to appear after 2 days. So day 1 and 2 are always without symptoms. Day 3, 4, 5 are without symptoms half the time. On day 6 and after, the infectivity goes down.
