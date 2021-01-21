@@ -8,6 +8,8 @@
 * Max Planck model, infectivity tool [link](https://www.zeit.de/wissen/gesundheit/2020-11/coronavirus-aerosols-infection-risk-hotspot-interiors?utm_referrer=https%3A%2F%2Ft.co%2F)  Good graphics! Jos Lelieveld (Int. J. Environ. Res. Public Health: Lelieveld et al., 2020)
 
 ## Key parameters
+* Current infections
+  * get from https://covid19-projections.com/
 * Quanta emissions rates (breathing, talking, sneezing, singing, etc)
 * Ascertainment Bias
   * recommend using 3.0. See [[Ascertainment Bias]]
