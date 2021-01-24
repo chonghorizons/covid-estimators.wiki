@@ -11,6 +11,7 @@
 * Current infections
   * get from https://covid19-projections.com/
 * Quanta emissions rates (breathing, talking, sneezing, singing, etc)
+* [[SuperEmitters]]
 * Ascertainment Bias
   * recommend using 3.0. See [[Ascertainment Bias]]
 * Relative importance of droplets vs aerosols 
