@@ -1,5 +1,5 @@
 # Current Hypothesis:
-Most cases infect less than 1 other person. 
+Most cases (emitters) infect less than 1 other person. 
 
 But about 1 in 10 cases (90th percentile) can infect a few dozen. 
 
