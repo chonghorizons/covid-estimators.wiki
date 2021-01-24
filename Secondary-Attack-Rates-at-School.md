@@ -25,4 +25,4 @@ mandatory (12)`
 ### Speculation based on inhalation rates
 * Based on lower inhalation rates, young people may be about 1/4 of the risk of getting infected.
 * Based on lower disease severity, young people might also be about 1/4 the amount of infective virus shed.(quanta)
-* This 1/16th (-94% reduction) in infectivity is good. However, it may still be a pathway for "hidden" community transmission
+* This 1/16th (-94% reduction) in infectivity is good. However, it may still be a pathway for "hidden" community transmission and overlapping pods/serial transmission.
