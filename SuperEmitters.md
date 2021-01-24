@@ -18,8 +18,8 @@ However, since this is a [log normal](https://en.wikipedia.org/wiki/Log-normal_d
 More interesting is the infectivity distribution.
 
 * The median case is 10^6 GE/mL
-* The 90th percentile is 1.28*stdDev or 10^(6+1.28*2) = 10^(8.56). This is 363 times as much GE/ml concentration as the median.
-* the 99th percentile is 2.33*stdDev of 10^(6+2.33*2) = 10^(10.66). This is 45700 times as much GE/ml concentration as the median.
+* The 90th percentile is 1.28\*stdDev or 10^(6+1.28\*2) = 10^(8.56). This is 363 times as much GE/ml concentration as the median.
+* the 99th percentile is 2.33\*stdDev of 10^(6+2.33\*2) = 10^(10.66). This is 45700 times as much GE/ml concentration as the median.
 NOTE: Someone, please check my probability understanding. It's easy I might be using the wrong formula. But the intuition is right.
 
 ### Protection level needed
