@@ -1,5 +1,9 @@
 # Current Hypothesis:
-Most cases infect less than 1 other person. But about 1 in 10 cases (90th percentile) can infect a few dozen. And 1 in 100 cases (99th percentile) can infect a few hundred (direct secondary infections from 1 index case)
+Most cases infect less than 1 other person. 
+
+But about 1 in 10 cases (90th percentile) can infect a few dozen. 
+
+And 1 in 100 cases (99th percentile) can infect a few hundred (direct secondary infections from 1 index case)
 
 ## Details
 
