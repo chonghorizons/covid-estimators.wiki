@@ -1,5 +1,5 @@
 # Current Hypothesis:
-Most probably cases (emitters) infect less than 1 other person.  (those below the median value)
+Most cases (emitters) probably infect less than 1 other person.  (those below the median value)
 
 But about 1 in 10 cases (90th percentile) can infect a few dozen. 
 
