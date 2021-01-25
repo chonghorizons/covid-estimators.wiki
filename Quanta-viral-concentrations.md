@@ -5,6 +5,8 @@ This means that superspreaders might be something like 10^4 more viral load than
 
 If we want to stop transmission, we need to target the 99% worst cases and have protection for hat. Not just something that protects for average cases.
 
+See also [[SuperEmitters]]
+
 ## SOURCE
 Great paper looking at correlating saliva RNA loads to disease severity. It is a better predictor than nasopharyngeal RNA loads.
 
