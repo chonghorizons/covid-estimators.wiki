@@ -9,7 +9,7 @@ And 1 in 100 cases (99th percentile) can infect a few hundred (direct secondary 
 
 Eyeballing https://www.medrxiv.org/content/10.1101/2021.01.04.21249236v1.full.pdf (saliva data, not PCR nasopharyngeal) and https://twitter.com/linseymarr/status/1348386351654252550,
 
-RNA loads are about 10^3 to 10^10 GE/ml, with a median of 10^6. 
+RNA loads are about 10^2 to 10^10 GE/ml, with a median of 10^6. 
 
 The mean of the log10'ed variable is about 6, with a standard deviation of about 2. 
 
