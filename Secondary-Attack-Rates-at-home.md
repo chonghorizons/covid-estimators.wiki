@@ -1,10 +1,13 @@
 ## Working Hypothesis
-Over a 1 week period (the course of the infection), a co-inhabitant risk (not wearing masks) of getting infected  is someone else in the bubble is infected is set to 50-90%.
-* 50% if interaction is medium. Example: eating meals and being the the same room often.
-* 90% if interaction is high. Example: a couple that sleeps in the same bed. A parent who is taking care of a 6yo.
+Over a 1 week period (the course of the infection), a co-inhabitant risk (not wearing masks) of getting infected  is someone else in the bubble is infected is set to 20-60%.
+* 40% if interaction is medium. Example: eating meals and being the the same room often.
+* 60% if interaction is high. Example: a couple that sleeps in the same bed. A parent who is taking care of a 6yo.
 * 20% if interaction is minimal. Like roommates who share a bathroom.
 
 ## Details
+* Update Jan 2021:  The logNormal distribution of RNA suggests high variance in attack rates: see https://observablehq.com/@chonghorizons/covid-superemitters
+  * Revised the estimate down from 20-90% to 20-60% of all cases, including the super low-concentration cases.
+
 * India study (Science? lookup) that talks about secondary attack rate in developing country.
   * This study is also good for child-to-adult and child-to-child attack rates.
 * [Your home is a hotspot](https://www.cnn.com/2020/12/14/health/home-covid-hotspot-study-wellness/index.html). It's a good article with good links to studies I didn't realize.
