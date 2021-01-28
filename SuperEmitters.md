@@ -22,6 +22,13 @@ More interesting is the infectivity distribution.
 * the 99th percentile is 2.33\*stdDev of 10^(6+2.33\*2) = 10^(10.66). This is 45700 times as much GE/ml concentration as the median.
 NOTE: Someone, please check my probability understanding. It's easy I might be using the wrong formula. But the intuition is right.
 
+### Calculator
+I added a superemitter calculator. Given a range of RNA concentration loads, it calculates useful parameters of infectivity share.
+
+https://observablehq.com/@chonghorizons/covid-superemitters
+
+
+
 ### Protection level needed
 When looking at the 90th percentile and 99th percentile of cases, the virus can easily blow right past good ventilation as well as N95 masks. Avoidance of crowds and time exposure are the big things to do. And, of course, I'm a fan of http://viralhelmets.com that have 99.99% filtration.
 
