@@ -8,7 +8,7 @@ Over a 1 week period (the course of the infection), a co-inhabitant risk (not we
 * Update Jan 2021:  The logNormal distribution of RNA suggests high variance in attack rates: see https://observablehq.com/@chonghorizons/covid-superemitters
   * Revised the estimate down from 20-90% to 20-60% of all cases, including the super low-concentration cases.
 
-* India study (Science? lookup) that talks about secondary attack rate in developing country.
+* India study https://science.sciencemag.org/content/370/6517/691 that talks about secondary attack rate in developing country.
   * This study is also good for child-to-adult and child-to-child attack rates.
 * [Your home is a hotspot](https://www.cnn.com/2020/12/14/health/home-covid-hotspot-study-wellness/index.html). It's a good article with good links to studies I didn't realize.
 * 53% Secondary attack rate, Fall 2020 in the US. [CDC in MMWR, link](https://www.cdc.gov/mmwr/volumes/69/wr/mm6944e1.htm?s_cid=mm6944e1_w)
